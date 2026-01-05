@@ -1,0 +1,20 @@
+@model List<Level_1___Foundation_Building.Models.Student>
+
+@* Razor Comment: Styled Student List *@
+
+<div class="page-container">
+
+    <h2>@ViewData["Title"]</h2>
+
+    <ul class="data-list">
+        @foreach (var student in Model)
+        {
+            <li>
+                @Html.Encode(student.FullName)
+                |
+                <a href="/Student/Details/@student.StudentId">View Details</a>
+            </li>
+        }
+    </ul>
+
+</div>

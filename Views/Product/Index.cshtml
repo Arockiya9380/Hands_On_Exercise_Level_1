@@ -1,0 +1,17 @@
+@model Level_1___Foundation_Building.Models.Product
+
+@* Razor Comment: Styled Product View *@
+
+<div class="page-container">
+
+    <h2>@ViewData["Title"]</h2>
+
+    <ul class="data-list">
+        <li><strong>Name:</strong> @Model.Name</li>
+        <li><strong>Price:</strong> ₹@Model.Price</li>
+        <li><strong>Category:</strong> @Model.Category</li>
+    </ul>
+
+    <p class="btn">Product Loaded Successfully</p>
+
+</div>

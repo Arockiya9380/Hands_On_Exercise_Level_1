@@ -1,0 +1,18 @@
+@model Level_1___Foundation_Building.Models.Student
+
+@* Razor Comment: Styled Student Details *@
+
+<div class="page-container">
+
+    <h2>@ViewBag.PageTitle</h2>
+
+    <ul class="data-list">
+        <li><strong>ID:</strong> @Model.StudentId</li>
+        <li><strong>Name:</strong> @Html.Encode(Model.FullName)</li>
+        <li><strong>Email:</strong> @Html.Encode(Model.Email)</li>
+        <li><strong>Age:</strong> @Model.Age</li>
+    </ul>
+
+    <a class="btn" href="/Student/List">Back to List</a>
+
+</div>
